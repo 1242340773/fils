@@ -1,0 +1,6 @@
+
+.idea
+dist
+build
+logs
+__pycache__
